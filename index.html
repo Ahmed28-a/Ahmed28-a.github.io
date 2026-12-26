@@ -6,6 +6,8 @@
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="مسام — MASAM: مشروع جلد طبيعي صناعة يدوية. شنط ومحافظ وحفر بالليزر على الجلد. قطعة إيكاروس الوحيدة معروضة للبيع الآن." />
 <meta property="og:type" content="website" />
+<link rel="canonical" href="https://ahmed28-a.github.io/" />
+<meta property="og:url" content="https://ahmed28-a.github.io/" />
 <meta property="og:site_name" content="مسام — MASAM" />
 <meta property="og:title" content="مسام — MASAM | جلد طبيعي صناعة يدوية" />
 <meta property="og:description" content="جلد طبيعي بيتصنّع بالإيد وبيعيش العمر كله. قطعة إيكاروس الوحيدة — جلد طبيعي كامل وحفر ليزر — معروضة للبيع الآن بـ١٬٨٠٠ جنيه: ٥٠٪ عربون، وبتعاينها قبل سداد الباقي." />
@@ -17,6 +19,8 @@
 <meta name="twitter:image" content="https://muse.ai/s/mwq-msm-masam-hxy6xokxoxcxkxf7xv/_mJvrar9iEcBnoDvHky-I-zBVmsgJp0mKtzggwgchyY/assets/01-hero.jpg" />
 <link rel="icon" href="data:," />
 <title>مسام — MASAM | جلد طبيعي صناعة يدوية</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "شنطة إيكاروس — جلد طبيعي صناعة يدوية", "description": "شنطة كروس من جلد طبيعي كامل، محفور عليها بالليزر إيكاروس طاير ناحية الشمس، خياطة يدوية وبطانة شمواه. قطعة واحدة.", "image": "https://ahmed28-a.github.io/assets/01-hero.jpg", "brand": {"@type": "Brand", "name": "مسام / MASAM"}, "offers": {"@type": "Offer", "price": "1800", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://ahmed28-a.github.io/#icarus"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "مدة تنفيذ القطعة الكاستم قد إيه؟", "acceptedAnswer": {"@type": "Answer", "text": "الشغل يدوي بالكامل — قص وخياطة وحفر بإيد واحدة — فبياخد أيام حسب نوع القطعة وتفاصيلها. المعاد النهائي بيتأكد معاك في الشات قبل ما الشغل يبدأ، وبيوصلك صور تحديثات وهو بيتنفذ."}}, {"@type": "Question", "name": "فيه عربون؟ والدفع بيتم إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه: بتدفع ٥٠٪ من قيمة الطلب عربون، وبتعاين المنتج قبل سداد باقي المبلغ. العربون بيحجز الجلد والخامات باسمك من أول يوم، والباقي بيتسدد بعد ما تعاين قطعتك بنفسك."}}, {"@type": "Question", "name": "التوصيل لفين؟", "acceptedAnswer": {"@type": "Answer", "text": "التوصيل داخل القاهرة والجيزة، وباقي المحافظات بالاتفاق في الشات حسب وسيلة الشحن المتاحة وقتها."}}, {"@type": "Question", "name": "فيه صيانة بعد البيع؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه — صيانة بسيطة للغرز والجلد متاحة لعملاء مسام. لو غرزة فكت أو الجلد احتاج ترطيب وتظبيط، كلّمنا في الخاص ونظبطها مع بعض."}}, {"@type": "Question", "name": "قطعة إيكاروس المعروضة — أقدر أعاينها قبل سداد باقي تمنها؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه — بتدفع ٥٠٪ من تمنها عربون عشان تتحجز باسمك، وبتعاينها بنفسك قبل سداد الـ٥٠٪ الباقية: امسكها، شم ريحة الجلد الأصلي، قلّبها غرزة غرزة، وبعدين كمّل باقي المبلغ."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800;900&family=Marcellus&display=swap" rel="stylesheet" />
@@ -478,6 +482,9 @@
   .photo-preview.show{display:block}
   .photo-preview img{max-width:220px;max-height:220px;border-radius:10px;border:1px solid var(--line-strong);object-fit:cover}
   .q-submit{margin-top:26px;width:100%;justify-content:center;font-size:17.5px;cursor:pointer;border:none}
+  .q-submit:disabled{opacity:.45;cursor:not-allowed}
+  .field-error{color:#ff9d8a;font-size:14.5px;margin:6px 0 0}
+  .q-note{text-align:center;color:var(--muted);font-size:14.5px;margin:10px 0 0}
   .pay-note{
     margin-top:24px;padding:14px 18px;border:1px dashed var(--line-strong);border-radius:10px;
     background:rgba(211,162,78,.07);color:var(--ink);font-size:15.5px;text-align:center;
@@ -595,7 +602,7 @@
   <!-- ===== HERO ===== -->
   <div class="hero">
     <div class="hero-media" aria-hidden="true">
-      <img src="assets/01-hero.jpg" alt="" fetchpriority="high" />
+      <img src="assets/01-hero.jpg" alt="شنطة إيكاروس الكروس من الجلد الطبيعي البني الجملي، نقش إيكاروس المحفور بالليزر على الغطا والخياطة اليدوية باينة على الحواف" width="1824" height="1376" fetchpriority="high" decoding="async" />
     </div>
     <div class="hero-inner">
       <h1 class="hero-name">مسام</h1>
@@ -632,7 +639,7 @@
         </ul>
       </div>
       <figure class="reveal">
-        <img loading="lazy" decoding="async" src="assets/04-lifestyle.jpg" alt="شنطة إيكاروس الجلد الطبيعي في الاستخدام اليومي على طاولة مقهى" />
+        <img loading="lazy" decoding="async" src="assets/04-lifestyle.jpg" alt="شنطة إيكاروس الجلد الطبيعي في الاستخدام اليومي على طاولة مقهى" width="1824" height="1376" />
         <figcaption>جلد طبيعي بيحلى مع الاستعمال اليومي</figcaption>
       </figure>
     </div>
@@ -646,13 +653,12 @@
       <div class="piece-grid">
         <div class="viewer reveal">
           <div class="viewer-main">
-            <img id="viewerImg" src="assets/01-hero.jpg" alt="شنطة إيكاروس — جلد طبيعي بنقش إيكاروس المحفور بالليزر" loading="lazy" decoding="async" />
+            <img id="viewerImg" tabindex="0" role="button" aria-label="افتح صورة شنطة إيكاروس بحجم كبير" src="assets/02-detail.jpg" alt="لقطة قريبة لشنطة إيكاروس الجلد الطبيعي، نقش إيكاروس المحفور بالليزر ومسام الجلد والغرز اليدوية باينة في التفاصيل" width="1824" height="1376" loading="lazy" decoding="async" />
           </div>
           <div class="viewer-thumbs" role="group" aria-label="صور الشنطة">
-            <button type="button" class="active" data-full="assets/01-hero.jpg" data-alt="شنطة إيكاروس من الأمام على خلفية الاستوديو الدافئة"><img src="assets/01-hero.jpg" alt="صورة الشنطة الرئيسية" /></button>
-            <button type="button" data-full="assets/02-detail.jpg" data-alt="لقطة قريبة لنقش إيكاروس المحفور بالليزر ومسام الجلد والغرز اليدوية"><img loading="lazy" decoding="async" src="assets/02-detail.jpg" alt="تفاصيل النقش والغرز" /></button>
-            <button type="button" data-full="assets/03-editorial.jpg" data-alt="شنطة إيكاروس في لقطة بإضاءة درامية"><img loading="lazy" decoding="async" src="assets/03-editorial.jpg" alt="لقطة الشنطة الدرامية" /></button>
-            <button type="button" data-full="assets/04-lifestyle.jpg" data-alt="شنطة إيكاروس في الاستخدام اليومي"><img loading="lazy" decoding="async" src="assets/04-lifestyle.jpg" alt="الشنطة في الاستخدام اليومي" /></button>
+            <button type="button" class="active" data-full="assets/02-detail.jpg" data-alt="لقطة قريبة لنقش إيكاروس المحفور بالليزر ومسام الجلد والغرز اليدوية"><img loading="lazy" decoding="async" src="assets/02-detail.jpg" alt="مصغرة لقطة قريبة لنقش إيكاروس المحفور بالليزر على الجلد الطبيعي ومسام الجلد والغرز اليدوية" width="1824" height="1376" /></button>
+            <button type="button" data-full="assets/03-editorial.jpg" data-alt="شنطة إيكاروس في لقطة بإضاءة درامية"><img loading="lazy" decoding="async" src="assets/03-editorial.jpg" alt="مصغرة شنطة إيكاروس الجلد الطبيعي بإضاءة درامية، نقش إيكاروس المحفور بالليزر ظاهر على الغطا" width="1824" height="1376" /></button>
+            <button type="button" data-full="assets/04-lifestyle.jpg" data-alt="شنطة إيكاروس في الاستخدام اليومي"><img loading="lazy" decoding="async" src="assets/04-lifestyle.jpg" alt="مصغرة شنطة إيكاروس الجلد الطبيعي في الاستخدام اليومي على طاولة مقهى" width="1824" height="1376" /></button>
           </div>
         </div>
 
@@ -699,7 +705,7 @@
       </div>
       <div class="story-days">
         <article class="day reveal">
-          <img src="assets/05-workshop-1.jpg" alt="شنطة إيكاروس على طاولة الورشة بعد قص الجلد وتجهيز القطع" loading="lazy" />
+          <img decoding="async" src="assets/05-workshop-1.jpg" alt="شنطة إيكاروس على طاولة الورشة بعد قص الجلد وتجهيز القطع" loading="lazy" width="1400" height="1054" />
           <div class="day-body">
             <span class="day-tag">اليوم الأول</span>
             <h3>القص والتجهيز</h3>
@@ -707,7 +713,7 @@
           </div>
         </article>
         <article class="day reveal">
-          <img src="assets/06-workshop-2.jpg" alt="لقطة قريبة من الورشة لغرز الشنطة اليدوية والحزام بعد التجميع" loading="lazy" />
+          <img decoding="async" src="assets/06-workshop-2.jpg" alt="لقطة قريبة من الورشة لغرز الشنطة اليدوية والحزام بعد التجميع" loading="lazy" width="1400" height="1054" />
           <div class="day-body">
             <span class="day-tag">اليوم التاني</span>
             <h3>الخياطة والتجميع</h3>
@@ -715,7 +721,7 @@
           </div>
         </article>
         <article class="day reveal">
-          <img src="assets/07-workshop-3.jpg" alt="شنطة إيكاروس من الجانب في الورشة بعد حفر النقش بالليزر والتشطيب" loading="lazy" />
+          <img decoding="async" src="assets/07-workshop-3.jpg" alt="شنطة إيكاروس من الجانب في الورشة بعد حفر النقش بالليزر والتشطيب" loading="lazy" width="1400" height="1054" />
           <div class="day-body">
             <span class="day-tag">اليوم التالت</span>
             <h3>الحفر والتشطيب</h3>
@@ -769,20 +775,20 @@
         <p>دوس على أي صورة عشان تشوفها كبيرة. الحفر بالليزر على الجلد الطبيعي بيبيّن مسام الجلد نفسه حوالين الرسم — التفاصيل دي مبتتعملش في الجلد الصناعي.</p>
       </div>
       <div class="gallery-grid">
-        <figure class="g-item g-a reveal" data-cap="القطعة كاملة — جلد طبيعي كامل وحزام يدوي الخياطة" tabindex="0">
-          <img src="assets/01-hero.jpg" alt="شنطة إيكاروس كاملة من الأمام" />
-          <figcaption><b>القطعة كاملة</b>جلد طبيعي كامل، وحزام مخيّط بالإيد</figcaption>
+        <figure class="g-item g-a reveal" data-cap="من الجانب في الورشة — شنطة إيكاروس بعد حفر النقش بالليزر والتشطيب" tabindex="0">
+          <img loading="lazy" decoding="async" src="assets/07-workshop-3.jpg" alt="شنطة إيكاروس الجلد الطبيعي من الجانب في الورشة بعد حفر نقش إيكاروس بالليزر وتشطيب الحواف" width="1400" height="1054" />
+          <figcaption><b>من الجانب</b>بعد الحفر بالليزر وتشطيب الحواف</figcaption>
         </figure>
         <figure class="g-item g-b reveal" data-cap="نقش إيكاروس — حفر بالليزر بيبيّن مسام الجلد حوالين الرسم" tabindex="0">
-          <img loading="lazy" decoding="async" src="assets/02-detail.jpg" alt="لقطة قريبة لنقش إيكاروس ومسام الجلد" />
+          <img loading="lazy" decoding="async" src="assets/02-detail.jpg" alt="لقطة قريبة لشنطة إيكاروس الجلد الطبيعي، نقش إيكاروس المحفور بالليزر ومسام الجلد حوالين الرسم والغرز اليدوية" width="1824" height="1376" />
           <figcaption><b>النقش والمسام</b>حفر ليزر… وكل غرزة معمولة بالإيد</figcaption>
         </figure>
         <figure class="g-item g-c reveal" data-cap="لقطة درامية — تلات أيام شغل، حوالي ٨ ساعات شغل فعلي: قص وخياطة وحفر" tabindex="0">
-          <img loading="lazy" decoding="async" src="assets/03-editorial.jpg" alt="شنطة إيكاروس بإضاءة درامية" />
+          <img loading="lazy" decoding="async" src="assets/03-editorial.jpg" alt="شنطة إيكاروس الكروس من الجلد الطبيعي بإضاءة درامية، نقش إيكاروس المحفور بالليزر على الغطا" width="1824" height="1376" />
           <figcaption><b>معمولة تعيش</b>مش تتبدّل كل موسم</figcaption>
         </figure>
         <figure class="g-item g-d reveal" data-cap="في يومك — حجم عملي وبطانة شمواه من جوّه، والجلد بيحلى مع الاستعمال" tabindex="0">
-          <img loading="lazy" decoding="async" src="assets/04-lifestyle.jpg" alt="شنطة إيكاروس في الاستخدام اليومي على طاولة مقهى" />
+          <img loading="lazy" decoding="async" src="assets/04-lifestyle.jpg" alt="شنطة إيكاروس في الاستخدام اليومي على طاولة مقهى" width="1824" height="1376" />
           <figcaption><b>شنطة يومك كله</b>بتكبر معاك… وتبقى شبهك</figcaption>
         </figure>
       </div>
@@ -887,6 +893,7 @@
               <label class="chip"><input type="radio" name="ptype" value="حزام" /><span>حزام</span></label>
               <label class="chip"><input type="radio" name="ptype" value="قطعة تانية" /><span>قطعة تانية</span></label>
             </div>
+            <p class="field-error" id="qTypeError" role="alert" hidden>اختار نوع القطعة اللي عايزها.</p>
           </div>
 
           <div class="field">
@@ -937,19 +944,21 @@
 
           <div class="field">
             <label for="qName">اسمك <span class="req" aria-hidden="true">*</span> <span class="opt">(مطلوب)</span></label>
-            <input type="text" id="qName" autocomplete="name" placeholder="الاسم اللي نناديلك بيه" aria-required="true" />
+            <input type="text" id="qName" autocomplete="name" placeholder="الاسم اللي نناديلك بيه" aria-required="true" aria-describedby="qNameError" />
+            <p class="field-error" id="qNameError" role="alert" hidden>اكتب اسمك عشان نعرف نرد عليك.</p>
           </div>
 
           <div class="field">
             <label for="qContact">رقم الموبايل أو وسيلة التواصل <span class="req" aria-hidden="true">*</span> <span class="opt">(مطلوب)</span></label>
-            <input type="tel" id="qContact" autocomplete="tel" placeholder="رقم موبايل أو واتساب" aria-required="true" />
+            <input type="tel" id="qContact" autocomplete="tel" placeholder="رقم موبايل أو واتساب" aria-required="true" aria-describedby="qContactError" />
+            <p class="field-error" id="qContactError" role="alert" hidden>اكتب رقم موبايل صحيح نقدر نتواصل معاك عليه.</p>
           </div>
 
           <div class="field full">
             <div class="photo-field">
               <label for="qPhoto">صورة مرجعية <span class="opt">(اختياري — شكل عاجبك أو رسمة عايز زيها)</span></label>
               <input type="file" id="qPhoto" accept="image/*" />
-              <div class="photo-preview" id="photoPreview"><img id="photoPreviewImg" alt="معاينة الصورة المرجعية اللي اخترتها" /></div>
+              <div class="photo-preview" id="photoPreview"><img id="photoPreviewImg" alt="معاينة الصورة المرجعية اللي اخترتها" width="440" height="440" loading="lazy" decoding="async" /></div>
               <p class="photo-note">الصورة هتتبعت في شات إنستجرام نفسه بعد ما تبعت الرسالة — ابعت الرسالة الأول، وبعدين ارفق الصورة في نفس الشات.</p>
             </div>
           </div>
@@ -958,7 +967,8 @@
 
         <p class="pay-note"><b>الدفع:</b> بتدفع ٥٠٪ من قيمة الطلب عربون، وبتعاين المنتج قبل سداد باقي المبلغ.</p>
         <p class="q-error" id="qError" role="alert">فيه خانات مطلوبة ناقصة: اكتب اسمك ووسيلة تواصل نقدر نرد عليك بيها، عشان الطلب يوصلنا صح.</p>
-        <button type="submit" class="btn btn-gold q-submit">جهّز رسالة الطلب</button>
+        <button type="submit" class="btn btn-gold q-submit" id="qSubmit" disabled>ابعت طلبك على واتساب</button>
+        <p class="q-note">هيفتح واتساب برسالة جاهزة — أو انسخ الرسالة وابعتها على إنستجرام</p>
 
         <div class="q-result" id="qResult">
           <h3>رسالتك جاهزة</h3>
@@ -1055,7 +1065,7 @@
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عارض الصور">
   <button class="lb-btn lb-close" id="lbClose" aria-label="إغلاق">✕</button>
   <button class="lb-btn lb-prev" id="lbPrev" aria-label="الصورة السابقة">›</button>
-  <img id="lbImg" src="assets/01-hero.jpg" alt="شنطة إيكاروس كاملة من الأمام" />
+  <img loading="lazy" id="lbImg" src="assets/07-workshop-3.jpg" alt="شنطة إيكاروس الجلد الطبيعي من الجانب في الورشة بعد حفر نقش إيكاروس بالليزر وتشطيب الحواف" width="1400" height="1054" decoding="async" />
   <p class="cap" id="lbCap"></p>
   <button class="lb-btn lb-next" id="lbNext" aria-label="الصورة التالية">‹</button>
 </div>
@@ -1082,7 +1092,7 @@
 
   /* ---------- lightbox ---------- */
   var shots = [
-    { src:'assets/01-hero.jpg',     cap:'القطعة كاملة — جلد طبيعي كامل وحزام يدوي الخياطة', alt:'شنطة إيكاروس كاملة من الأمام' },
+    { src:'assets/07-workshop-3.jpg', cap:'من الجانب في الورشة — شنطة إيكاروس بعد حفر النقش بالليزر والتشطيب', alt:'شنطة إيكاروس الجلد الطبيعي من الجانب في الورشة بعد حفر نقش إيكاروس بالليزر وتشطيب الحواف' },
     { src:'assets/02-detail.jpg',   cap:'نقش إيكاروس — حفر بالليزر بيبيّن مسام الجلد حوالين الرسم', alt:'لقطة قريبة لنقش إيكاروس ومسام الجلد' },
     { src:'assets/03-editorial.jpg',cap:'لقطة درامية — تلات أيام شغل، حوالي ٨ ساعات شغل فعلي: قص وخياطة وحفر', alt:'شنطة إيكاروس بإضاءة درامية' },
     { src:'assets/04-lifestyle.jpg',cap:'في يومك — حجم عملي وبطانة شمواه من جوّه، والجلد بيحلى مع الاستعمال', alt:'شنطة إيكاروس في الاستخدام اليومي' }
@@ -1091,6 +1101,7 @@
   var lbImg = document.getElementById('lbImg');
   var lbCap = document.getElementById('lbCap');
   var current = 0;
+  var lastTrigger = null;
 
   function show(i){
     current = (i + shots.length) % shots.length;
@@ -1098,7 +1109,8 @@
     lbImg.alt = shots[current].alt;
     lbCap.textContent = shots[current].cap;
   }
-  function openLb(i){
+  function openLb(i, trigger){
+    lastTrigger = trigger || document.activeElement;
     show(i);
     lb.classList.add('open');
     document.body.style.overflow = 'hidden';
@@ -1107,18 +1119,19 @@
   function closeLb(){
     lb.classList.remove('open');
     document.body.style.overflow = '';
+    if(lastTrigger && lastTrigger.focus) lastTrigger.focus();
   }
 
   document.querySelectorAll('.g-item').forEach(function(item, idx){
-    item.addEventListener('click', function(){ openLb(idx); });
+    item.addEventListener('click', function(){ openLb(idx, item); });
     item.addEventListener('keydown', function(e){
-      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openLb(idx); }
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openLb(idx, item); }
     });
   });
   viewerImg.addEventListener('click', function(){
     var src = viewerImg.getAttribute('src');
     var idx = shots.findIndex(function(s){ return s.src === src; });
-    openLb(idx < 0 ? 0 : idx);
+    openLb(idx < 0 ? 0 : idx, viewerImg);
   });
 
   document.getElementById('lbClose').addEventListener('click', closeLb);
@@ -1128,6 +1141,13 @@
   document.addEventListener('keydown', function(e){
     if(!lb.classList.contains('open')) return;
     if(e.key === 'Escape') closeLb();
+    if(e.key === 'Tab'){
+      var focusables = Array.prototype.slice.call(lb.querySelectorAll('button:not([disabled])'));
+      if(!focusables.length) return;
+      var first = focusables[0], last = focusables[focusables.length - 1];
+      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
     if(e.key === 'ArrowLeft') show(current + 1);   /* RTL: left = next */
     if(e.key === 'ArrowRight') show(current - 1);
   });
@@ -1216,6 +1236,30 @@
       return r ? r.value : '';
     }
 
+    var WHATSAPP_NUMBER = '201019301994';
+    var qSubmit = document.getElementById('qSubmit');
+    function validateForm(showErrors){
+      var name = qVal('qName');
+      var phone = qVal('qContact').replace(/[^0-9+]/g,'');
+      var type = qRadio('ptype');
+      var nameOk = name.length >= 2;
+      var phoneOk = phone.replace(/\D/g,'').length >= 10;
+      var typeOk = !!type;
+      if(showErrors){
+        document.getElementById('qNameError').hidden = nameOk;
+        document.getElementById('qContactError').hidden = phoneOk;
+        document.getElementById('qTypeError').hidden = typeOk;
+        document.getElementById('qName').classList.toggle('invalid', !nameOk);
+        document.getElementById('qContact').classList.toggle('invalid', !phoneOk);
+      }
+      var valid = nameOk && phoneOk && typeOk;
+      if(qSubmit) qSubmit.disabled = !valid;
+      return valid;
+    }
+    qForm.addEventListener('input', function(){ validateForm(true); });
+    qForm.addEventListener('change', function(){ validateForm(true); });
+    validateForm(false);
+
     qForm.addEventListener('submit', function(e){
       e.preventDefault();
       var name = qVal('qName');
@@ -1225,7 +1269,7 @@
       var contactEl = document.getElementById('qContact');
       nameEl.classList.toggle('invalid', !name);
       contactEl.classList.toggle('invalid', !contact);
-      if(!name || !contact){
+      if(!validateForm(true)){
         err.classList.add('show');
         err.scrollIntoView({ behavior:'smooth', block:'center' });
         (!name ? nameEl : contactEl).focus();
@@ -1256,7 +1300,9 @@
       lines.push('——————————');
       lines.push('مستني ردكم على التفاصيل والسعر والمدة. شكراً!');
 
-      document.getElementById('qMsg').value = lines.join('\n');
+      var message = lines.join('\n');
+      document.getElementById('qMsg').value = message;
+      window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message), '_blank', 'noopener');
       document.getElementById('copyOk').hidden = true;
       var result = document.getElementById('qResult');
       result.classList.add('show');
