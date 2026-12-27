@@ -485,6 +485,8 @@
   .q-submit:disabled{opacity:.45;cursor:not-allowed}
   .field-error{color:#ff9d8a;font-size:14.5px;margin:6px 0 0}
   .q-note{text-align:center;color:var(--muted);font-size:14.5px;margin:10px 0 0}
+  .q-copy-alt{display:block;margin:12px auto 0}
+  .q-copy-alt:disabled{opacity:.45;cursor:not-allowed}
   .pay-note{
     margin-top:24px;padding:14px 18px;border:1px dashed var(--line-strong);border-radius:10px;
     background:rgba(211,162,78,.07);color:var(--ink);font-size:15.5px;text-align:center;
@@ -838,13 +840,13 @@
       <div class="sec-head reveal">
         <div class="rule"></div>
         <h2>إزاي <em>تطلب؟</em></h2>
-        <p>الطلب والتواصل كله من خلال إنستجرام — أربع خطوات وقطعتك تبقى في إيدك.</p>
+        <p>الطلب أساسًا من خلال واتساب، وإنستجرام بديل — أربع خطوات وقطعتك تبقى في إيدك.</p>
       </div>
       <div class="steps">
         <div class="step reveal">
           <div class="n">١</div>
-          <h3>كلّمنا خاص</h3>
-          <p>ابعت رسالة على إنستجرام @masam_eg وقولنا عايز قطعة جاهزة ولا تصميم خاص.</p>
+          <h3>كلّمنا واتساب</h3>
+          <p>ابعت طلبك على واتساب من نموذج الطلب تحت، أو كلّمنا خاص على إنستجرام @masam_eg، وقولنا عايز قطعة جاهزة ولا تصميم خاص.</p>
         </div>
         <div class="step reveal">
           <div class="n">٢</div>
@@ -871,7 +873,7 @@
       <div class="sec-head reveal">
         <div class="rule"></div>
         <h2>اطلب قطعتك — <em>جاوب على الأسئلة دي</em></h2>
-        <p>كل سؤال هنا بيفرق في القطعة اللي هتوصلك. املأ اللي يناسبك، وفي الآخر هتتجهزلك رسالة مرتبة جاهزة للإرسال — انسخها وابعتها في خاص إنستجرام.</p>
+        <p>كل سؤال هنا بيفرق في القطعة اللي هتوصلك. املأ اللي يناسبك، وفي الآخر هتتجهزلك رسالة مرتبة جاهزة للإرسال على واتساب، أو انسخها وابعتها في خاص إنستجرام.</p>
       </div>
 
       <form class="q-form reveal" id="qForm" novalidate>
@@ -969,6 +971,7 @@
         <p class="q-error" id="qError" role="alert">فيه خانات مطلوبة ناقصة: اكتب اسمك ووسيلة تواصل نقدر نرد عليك بيها، عشان الطلب يوصلنا صح.</p>
         <button type="submit" class="btn btn-gold q-submit" id="qSubmit" disabled>ابعت طلبك على واتساب</button>
         <p class="q-note">هيفتح واتساب برسالة جاهزة — أو انسخ الرسالة وابعتها على إنستجرام</p>
+        <button type="button" class="copy-btn q-copy-alt" id="qCopyAlt" disabled>انسخ الرسالة</button>
 
         <div class="q-result" id="qResult">
           <h3>رسالتك جاهزة</h3>
@@ -1254,6 +1257,8 @@
       }
       var valid = nameOk && phoneOk && typeOk;
       if(qSubmit) qSubmit.disabled = !valid;
+      var qCopyAlt = document.getElementById('qCopyAlt');
+      if(qCopyAlt) qCopyAlt.disabled = !valid;
       return valid;
     }
     qForm.addEventListener('input', function(){ validateForm(true); });
@@ -1277,6 +1282,16 @@
       }
       err.classList.remove('show');
 
+      var message = buildMessage(name, contact);
+      document.getElementById('qMsg').value = message;
+      window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message), '_blank', 'noopener');
+      document.getElementById('copyOk').hidden = true;
+      var result = document.getElementById('qResult');
+      result.classList.add('show');
+      result.scrollIntoView({ behavior:'smooth', block:'nearest' });
+    });
+
+    function buildMessage(name, contact){
       var prodSel = document.getElementById('qProduct');
       var isReady = prodSel && prodSel.value !== 'custom';
       var lines = [];
@@ -1299,14 +1314,24 @@
       if(hasPhoto) lines.push('• عندي صورة مرجعية — هبعتها هنا في الشات بعد الرسالة دي.');
       lines.push('——————————');
       lines.push('مستني ردكم على التفاصيل والسعر والمدة. شكراً!');
+      return lines.join('\n');
+    }
 
-      var message = lines.join('\n');
+    document.getElementById('qCopyAlt').addEventListener('click', function(){
+      if(!validateForm(true)) return;
+      var message = buildMessage(qVal('qName'), qVal('qContact'));
       document.getElementById('qMsg').value = message;
-      window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message), '_blank', 'noopener');
-      document.getElementById('copyOk').hidden = true;
       var result = document.getElementById('qResult');
       result.classList.add('show');
-      result.scrollIntoView({ behavior:'smooth', block:'nearest' });
+      var ok = document.getElementById('copyOk');
+      function done(){ ok.hidden = false; result.scrollIntoView({ behavior:'smooth', block:'nearest' }); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(message).then(done, function(){
+          var msg = document.getElementById('qMsg'); msg.select(); document.execCommand('copy'); done();
+        });
+      } else {
+        var msg2 = document.getElementById('qMsg'); msg2.select(); document.execCommand('copy'); done();
+      }
     });
 
     document.getElementById('qCopy').addEventListener('click', function(){
